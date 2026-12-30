@@ -1,0 +1,10 @@
+Column,Description
+Order ID,Unique identifier for each order
+Product Name,Name of the product ordered
+Category,Product category
+Price (INR),Price of one unit in Indian rupees
+Quantity Sold,Number of units in the order
+Total Sales (INR),Order value in rupees (Price × Quantity Sold)
+Order Date,Date the order was placed
+Payment Method,Method used to pay for the order
+Customer Rating,Customer rating from 1.0 to 5.0
